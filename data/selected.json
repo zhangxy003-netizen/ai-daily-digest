@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28",
+  "fetched_at": "2026-11-29",
   "items": [
     {
       "id": "paper-2611.34232",
@@ -66,20 +66,31 @@
       "region": "国内",
       "title": "QwenLM/qwen-code",
       "authors": "通义千问 Qwen",
-      "published": "2026-11-28",
+      "published": "2026-11-29",
       "url": "https://github.com/QwenLM/qwen-code",
       "raw_summary": "An open-source AI coding agent that lives in your terminal."
     },
     {
-      "id": "news-gh-1041478561",
+      "id": "news-gh-1333065091",
       "type": "news",
-      "source": "通义千问 Qwen · GitHub",
+      "source": "DeepSeek · GitHub",
       "region": "国内",
-      "title": "QwenLM/qwen-code-docs",
-      "authors": "通义千问 Qwen",
+      "title": "deepseek-ai/deepseek-harness",
+      "authors": "DeepSeek",
       "published": "2026-11-28",
-      "url": "https://github.com/QwenLM/qwen-code-docs",
-      "raw_summary": "A documentation translation tool specifically designed for Qwen Code"
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "raw_summary": "DeepSeek Harness: Everything is a Plugin."
+    },
+    {
+      "id": "news-gh-936473202",
+      "type": "news",
+      "source": "DeepSeek · GitHub",
+      "region": "国内",
+      "title": "deepseek-ai/FlashMLA",
+      "authors": "DeepSeek",
+      "published": "2026-11-28",
+      "url": "https://github.com/deepseek-ai/FlashMLA",
+      "raw_summary": "FlashMLA: Efficient Multi-head Latent Attention Kernels"
     },
     {
       "id": "news-gh-1246459259",
@@ -91,17 +102,6 @@
       "published": "2026-11-28",
       "url": "https://github.com/MoonshotAI/kimi-code",
       "raw_summary": "Kimi Code CLI  —  The Starting Point for Next-Gen Agents"
-    },
-    {
-      "id": "news-gh-1256070689",
-      "type": "news",
-      "source": "MiniMax · GitHub",
-      "region": "国内",
-      "title": "MiniMax-AI/minimax-code",
-      "authors": "MiniMax",
-      "published": "2026-11-28",
-      "url": "https://github.com/MiniMax-AI/minimax-code",
-      "raw_summary": "An open-source coding agent for your terminal, powered by MiniMax."
     }
   ]
 }
