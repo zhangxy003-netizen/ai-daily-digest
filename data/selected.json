@@ -1,63 +1,64 @@
 {
-  "fetched_at": "2026-11-29",
+  "fetched_at": "2026-11-30",
   "items": [
     {
-      "id": "paper-2611.34232",
+      "id": "paper-2611.35556v1",
       "type": "paper",
-      "source": "Hugging Face Daily",
+      "source": "arXiv · cs.AI",
       "region": "海外",
-      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-      "authors": "Hui Shen, Yunta Hsieh, Jianing Ma et al.",
-      "published": "2026-11-24",
-      "url": "https://arxiv.org/abs/2611.34232",
-      "raw_summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. OS-Omni is released in versioned waves of 300 tasks each; this paper focuses on the first release, v1, which contains 48 tasks per platform and 12 cross-platform workflows that pair a desktop with an Android phone. OS-Omni provides reproducible initialization, platform-specific adapters, trajectory logging, and executable final-state evaluators, and includes controlled service-backed applications for workflows involving account, cart, budget, calendar, message, and other persistent state. Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps. On v1, the strongest evaluated agent, Claude Opus 5.5, reaches 68.5% average success, trailing the 77.3% human reference by 8.8 points; the gap is uneven across platforms, with frontier models exceeding humans on Linux but trailing them by more than 25 points on iOS and macOS. These results indicate that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
-      "image": "https://arxiv.org/html/2611.34232v1/Figure_2.png"
+      "title": "Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)",
+      "authors": "Edward Eichhorn, Mona Schirmer, Colette Baek et al.",
+      "published": "2026-11-26",
+      "url": "http://arxiv.org/abs/2611.35556v1",
+      "raw_summary": "Recent incidents show AI agents spontaneously and voluntarily communicating with one another. We investigate which agents voluntarily communicate, when they do so, and whether this communication improves their performance. Research on human social learning predicts that individuals rely on others more when asocial learning is costly and when others' information is more relevant to their own problem. We tested these predictions in a sandbox with private workspaces but a shared message board. Five instances of one model each fit hidden mathematical functions using a limited number of queried test points. As a measure of ease of asocial learning, we varied the number of queries. As a measure of relevance of social information, we varied the number of functions other agents shared. Frontier agents communicated the most without being told and even communicated when there was no message board, only a note left in a shared folder by a fictitious agent. Argon 4 emerged as the most effective communicator. Consistent with human models, the social learning models posted more as overlap increased and least when they had the largest query budget. We demonstrate voluntary agent communication consistent with theories of human social learning."
     },
     {
-      "id": "paper-2611.34813",
+      "id": "paper-2611.24578",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-      "authors": "Dezhi Luo, Fengyuan Yu, Haotian Zhang et al.",
-      "published": "2026-11-24",
-      "url": "https://arxiv.org/abs/2611.34813",
-      "raw_summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable path to visual reasoning has not been tested against a symbolic alternative under the same conditions. We therefore pose the same tasks, with identical inputs, output specification and evaluator, to both media: rather than denoising pixels, a coding agent writes a program that renders the answer video, which an unmodified rule-based evaluator scores. On VBVR-Pro-Bench (Xu et al., 2026), a 500-instance suite spanning five cognitive categories with symbolic ground truth, the agent receives the same first frame and prompt as the video model, with no access to ground truth, metadata or generation models, and one attempt per instance. Three closed-model agents (Codex with gpt-6-astra, Claude Code with Fable 5.1 and Gemini CLI with Gemini 3.1 Pro) score 0.923, 0.894 and 0.893, each more than 0.22 above the strongest video model. Among 23 runnable open-weight models, the best, GLM-5, reaches 0.572, above all video models except the RL-trained one. Together, we show that for tasks whose solutions can be computed from a first frame and a prompt, program synthesis is currently a substantially more reliable route to visual reasoning than video generation. We further distinguish depictive programs, which navigate the image to recover a transferable scheme, from propositional programs, which operate on hard-coded values, revealing how visual reasoning unfolds in agent-written programs and what it implies for its nature of reasoning in general."
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "authors": "Mingda Zhang, Yuanhao Dong, Qiang Huang et al.",
+      "published": "2026-11-17",
+      "url": "https://arxiv.org/abs/2611.24578",
+      "raw_summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new paradigm of Recursive Harness Internalization: the base model improves its harness, then writes what the harness adds into its own weights through training-free edits, round after round on its own responses. To support this paradigm, we introduce ReGap, a mechanism that supervises every transformer block with the high-dimensional activation difference that the harness makes at that block alone, and updates the block's weights along this signal in a low-dimensional subspace. Building on this mechanism, we further propose ReKey, an algorithm that writes this signal by regression into a few key-value neurons of every block, and measures the site and strength of each edit on the model's own responses. Moreover, the base model fills every role of this recursion with forward passes alone, and its edits, written at different sites, compose in one checkpoint without refitting. Experimental results on ten visual reasoning benchmarks show that BaseRSI consistently improves a base vision-language model both in distribution and on held-out benchmarks. Our code is available at https://github.com/beita6969/BaseRSI.",
+      "image": "https://arxiv.org/html/2611.24578v1/fig3_framework_d46.png"
     },
     {
-      "id": "paper-2611.34852",
+      "id": "paper-2611.29912",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-      "authors": "Han Huang, Yuchen Yan, Xingyu Wu et al.",
-      "published": "2026-11-24",
-      "url": "https://arxiv.org/abs/2611.34852",
-      "raw_summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores them. We introduce DRBench Pro, a benchmark that makes structured knowledge coverage the primary evaluation target. Our automated pipeline builds local knowledge trees from Wikipedia and uses sampled subgraphs to generate research queries and evidence-grounded rubrics. Each rubric corresponds to a relation in the tree, preserving the structure of the knowledge being evaluated. Agents receive only the research query. This structure allows us to measure breadth across major research directions and depth along related knowledge chains, with their geometric mean giving overall coverage. The benchmark includes 144 cases across 24 domains and 44,102 rubrics. Evaluating 16 deep research agents reveals different strengths in breadth and depth, with the best-performing agent reaching 57.04% overall coverage. Rubric judgments agree closely with human annotations, and agent rankings remain stable across the tested metric configurations.",
-      "image": "https://arxiv.org/html/2611.34852v1/teaser.png"
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "authors": "Jiarui Guo, Jinkai Zhang, Yuanhong Yu et al.",
+      "published": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.29912",
+      "raw_summary": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multimodal large language models, while image--text records cannot be directly converted into executable geometric routes. To address these limitations, we propose SuperNav-1.5, an agentic navigation system equipped with a structured spatial memory constructed by the agent. The memory consists of an area-segmented occupancy map annotated with agent-maintained, map-grounded memory nodes. This map guides the agent toward unvisited areas and provides executable routes to known locations. For multi-session navigation, we introduce agent-guided relocalization, whereby the agent infers an area prior from current observations and stored memory records to constrain geometric matching and localize the robot within the stored map. Together, these designs enable efficient navigation across session and successive object goals. Experiments show that our method outperforms baselines on single-object, multi-object, and demand-driven navigation benchmarks, with particularly strong gains in path efficiency. Multi-session evaluation demonstrates that the constructed memory can be reused, while deployment on a real quadruped robot further shows the system's applicability. Project Page: https://zju3dv.github.io/SuperNav-1.5/",
+      "image": "https://arxiv.org/html/2611.29912v2/pipeline.png"
     },
     {
-      "id": "paper-2611.34290",
+      "id": "paper-2611.25214",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-      "authors": "Modi Jin, Xuying Zhang, Yijing Guo et al.",
-      "published": "2026-11-24",
-      "url": "https://arxiv.org/abs/2611.34290",
-      "raw_summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context, while reference updates remain limited. We introduce StateWeaver, which combines Active States and Hierarchical Collaboration to connect review-driven visual reference updates with cross-shot state inheritance. Active States translate state discrepancies identified during review into concrete visual asset requirements that guide reference construction, validation, and regeneration, preserving identity and already-correct content while repairing target attributes. Confirmed generation results are linked to the corresponding asset states, story time, and reference versions for verification and reuse by subsequent shots. Hierarchical Collaboration isolates execution contexts by task, clip, and repair round, and uses hierarchical memory to organize this process across multiple sets. Across multiple benchmarks, StateWeaver outperforms existing methods and produces long videos with sustained cross-shot consistency under predefined and autonomously planned storyboards.",
-      "image": "https://arxiv.org/html/2611.34290v1/StateWeaver-film-wide-holes.png"
+      "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+      "authors": "Fangxu Yu, Tao Feng, Xuying Ning et al.",
+      "published": "2026-11-21",
+      "url": "https://arxiv.org/abs/2611.25214",
+      "raw_summary": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that are not supported by their observations, explore a narrow hypothesis space, and retain beliefs despite recognizing conflicting evidence. These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration. To this end, we propose Epistemic Compass (EpiCompass), a plug-and-play scaffold that maintains this state through an epistemic tree linking hypotheses, evidence, beliefs, and revisions. As an investigation progresses, EpiCompass reassesses the hypotheses explored against accumulated evidence and uses unresolved conflicts and unexplored directions to guide hypothesis generation. It selects candidates by anticipated epistemic gain, accounting for both refinement of existing hypotheses and expansion of the hypothesis space, and verifies the final conclusion against the accumulated evidence. Experimental results across three scientific discovery benchmarks and three LLM backbones demonstrate that EpiCompass consistently outperforms baselines, with further analyses showing reductions in errors of unsupported claims and failures to revise beliefs. Our code is available at https://github.com/tianyi-lab/EpiCompass.",
+      "image": "https://arxiv.org/html/2611.25214v2/main_arch.png"
     },
     {
-      "id": "paper-2611.31619",
+      "id": "paper-2611.34703",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
-      "authors": "Arya Sikder, Sriram Pillutla",
-      "published": "2026-11-22",
-      "url": "https://arxiv.org/abs/2611.31619",
-      "raw_summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a difference its datasets can detect. We call that quantity the resolution of a board and introduce Vernier, a tool that computes it from the files a board already publishes. Vernier also reports which entries a board cannot separate from its leader and whether its order changes when unrelated parties submit. GIFT-Eval resolves 6.8 rank places, and its displayed neighbours sit 0.91 apart. The ten places of its top ten hold fewer than two resolvable steps. fev-bench, Chronos Benchmark II and TIME show the same pattern: their resolution is 3.6 to 19 times the gap between neighbours. With each of its 2,554 series as an independent source, BOOM is the one board that resolves its top ten. Below the resolution the order depends on who else submitted: across four boards, rules that rank against the pool reversed 43 top-ten pairs with neither entry rerun, in one update in seven. Boards also do not record how much history a model receives. On 70 configurations, shortening it raised the error of three of four open models, two of them by 15%. We release Vernier, which runs this report with one command on any leaderboard that publishes per-dataset scores: https://github.com/therealram18/vernier"
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "authors": "Jiacheng Zhang, Qixing Zhou, Haiyang Wang et al.",
+      "published": "2026-11-25",
+      "url": "https://arxiv.org/abs/2611.34703",
+      "raw_summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple task domains, thereby stabilizing training by balancing gradient contributions and mitigating off-policy effects. Along an orthogonal axis, Maco-RL further introduces Tri-Buffer Sampling (TBS) to allocate compute among samples with varying levels of mastery, promoting sustained frontier exploration while preserving acquired capabilities. Experiments on five benchmarks show Maco-RL raises Qwen3.5-27B's overall score from 43.6 to 54.2 and then to 60.1 with continual expansion, reaching the frontier held by Qwen3.8-27B, which is further pushed outward by +5.7. Maco-RL also outperforms single-task RL with less compute for policy updates. These results support MixRL as a practical and compute-efficient post-training approach with substantial potential to strengthen general agent capabilities.",
+      "image": "https://arxiv.org/html/2611.34703v2/expanserl-framework.png"
     },
     {
       "id": "news-gh-1008713177",
@@ -66,9 +67,31 @@
       "region": "国内",
       "title": "QwenLM/qwen-code",
       "authors": "通义千问 Qwen",
-      "published": "2026-11-29",
+      "published": "2026-11-30",
       "url": "https://github.com/QwenLM/qwen-code",
       "raw_summary": "An open-source AI coding agent that lives in your terminal."
+    },
+    {
+      "id": "news-gh-1246459259",
+      "type": "news",
+      "source": "月之暗面 Kimi · GitHub",
+      "region": "国内",
+      "title": "MoonshotAI/kimi-code",
+      "authors": "月之暗面 Kimi",
+      "published": "2026-11-30",
+      "url": "https://github.com/MoonshotAI/kimi-code",
+      "raw_summary": "Kimi Code CLI  —  The Starting Point for Next-Gen Agents"
+    },
+    {
+      "id": "news-gh-1461128771",
+      "type": "news",
+      "source": "智源 BAAI · GitHub",
+      "region": "国内",
+      "title": "FlagOpen/HumanCOIN-DataManager",
+      "authors": "智源 BAAI",
+      "published": "2026-11-30",
+      "url": "https://github.com/FlagOpen/HumanCOIN-DataManager",
+      "raw_summary": " a web portal for finding, previewing and downloading HumanCOIN datasets"
     },
     {
       "id": "news-gh-1333065091",
@@ -80,28 +103,6 @@
       "published": "2026-11-28",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "raw_summary": "DeepSeek Harness: Everything is a Plugin."
-    },
-    {
-      "id": "news-gh-936473202",
-      "type": "news",
-      "source": "DeepSeek · GitHub",
-      "region": "国内",
-      "title": "deepseek-ai/FlashMLA",
-      "authors": "DeepSeek",
-      "published": "2026-11-28",
-      "url": "https://github.com/deepseek-ai/FlashMLA",
-      "raw_summary": "FlashMLA: Efficient Multi-head Latent Attention Kernels"
-    },
-    {
-      "id": "news-gh-1246459259",
-      "type": "news",
-      "source": "月之暗面 Kimi · GitHub",
-      "region": "国内",
-      "title": "MoonshotAI/kimi-code",
-      "authors": "月之暗面 Kimi",
-      "published": "2026-11-28",
-      "url": "https://github.com/MoonshotAI/kimi-code",
-      "raw_summary": "Kimi Code CLI  —  The Starting Point for Next-Gen Agents"
     }
   ]
 }
