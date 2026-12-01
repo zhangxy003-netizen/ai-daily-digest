@@ -1,64 +1,72 @@
 {
-  "fetched_at": "2026-11-30",
+  "fetched_at": "2026-12-01",
   "items": [
     {
-      "id": "paper-2611.35556v1",
+      "id": "paper-2611.41879",
       "type": "paper",
-      "source": "arXiv · cs.AI",
+      "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)",
-      "authors": "Edward Eichhorn, Mona Schirmer, Colette Baek et al.",
+      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+      "authors": "Dong Chen, Shuai Ge, Yu Fu et al.",
+      "published": "2026-11-29",
+      "url": "https://arxiv.org/abs/2611.41879",
+      "raw_summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as systems in which one or more models operate within an associated agent harness. We then categorize mechanisms for improving agent capabilities by the depth of experience-driven change in these systems, distinguishing within-task adaptation, self-evolution, and recursive self-improvement (RSI). For each level, we review representative methods across visual understanding, generation, computer use, and embodied interaction, examining their sources of experience, targets of change, and underlying mechanisms. Relevant benchmarks and evaluation protocols are also summarized, providing a reference for evaluating visual agents across diverse tasks and settings. To support further research, resources are available at http://visual-agent-survey.github.io",
+      "image": "https://arxiv.org/html/2611.41879v1/DNA.png"
+    },
+    {
+      "id": "paper-2611.37452",
+      "type": "paper",
+      "source": "Hugging Face Daily",
+      "region": "海外",
+      "title": "When Does Temporal Grounding Help Video Reasoning?",
+      "authors": "Yan Shu, Thomas De Min, Moreno D'Incà et al.",
       "published": "2026-11-26",
-      "url": "http://arxiv.org/abs/2611.35556v1",
-      "raw_summary": "Recent incidents show AI agents spontaneously and voluntarily communicating with one another. We investigate which agents voluntarily communicate, when they do so, and whether this communication improves their performance. Research on human social learning predicts that individuals rely on others more when asocial learning is costly and when others' information is more relevant to their own problem. We tested these predictions in a sandbox with private workspaces but a shared message board. Five instances of one model each fit hidden mathematical functions using a limited number of queried test points. As a measure of ease of asocial learning, we varied the number of queries. As a measure of relevance of social information, we varied the number of functions other agents shared. Frontier agents communicated the most without being told and even communicated when there was no message board, only a note left in a shared folder by a fictitious agent. Argon 4 emerged as the most effective communicator. Consistent with human models, the social learning models posted more as overlap increased and least when they had the largest query budget. We demonstrate voluntary agent communication consistent with theories of human social learning."
+      "url": "https://arxiv.org/abs/2611.37452",
+      "raw_summary": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by introducing ReliaNeedle, a controlled needle-in-a-haystack benchmark whose answers require the visual evidence inside the annotated span. To measure reliance without ground-truth span annotations, we introduce ReGAP, which compares the confidence change after deleting the predicted span with that after deleting equally long random segments, and validate it on ReliaNeedle. Despite strong results on standard metrics, most TGR models rely on their predicted spans less than their pretrained backbones do. We trace this weakness to training data and recipes. For the data, we introduce RelyGen to annotate VideoQA pairs with correctly located, necessary evidence spans; training on just 20k such samples more than doubles ReGAP. Our training analysis shows that supervised initialization is needed to couple answering with localization. Subsequent reinforcement learning with a grounding-only reward improves both reliance and accuracy, whereas rewarding answers erodes reliance. Finally, better temporal grounding improves accuracy only for high-reliance models, showing that temporal grounding helps video reasoning only when the answer relies on it."
     },
     {
-      "id": "paper-2611.24578",
+      "id": "paper-2611.39694",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
-      "authors": "Mingda Zhang, Yuanhao Dong, Qiang Huang et al.",
-      "published": "2026-11-17",
-      "url": "https://arxiv.org/abs/2611.24578",
-      "raw_summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new paradigm of Recursive Harness Internalization: the base model improves its harness, then writes what the harness adds into its own weights through training-free edits, round after round on its own responses. To support this paradigm, we introduce ReGap, a mechanism that supervises every transformer block with the high-dimensional activation difference that the harness makes at that block alone, and updates the block's weights along this signal in a low-dimensional subspace. Building on this mechanism, we further propose ReKey, an algorithm that writes this signal by regression into a few key-value neurons of every block, and measures the site and strength of each edit on the model's own responses. Moreover, the base model fills every role of this recursion with forward passes alone, and its edits, written at different sites, compose in one checkpoint without refitting. Experimental results on ten visual reasoning benchmarks show that BaseRSI consistently improves a base vision-language model both in distribution and on held-out benchmarks. Our code is available at https://github.com/beita6969/BaseRSI.",
-      "image": "https://arxiv.org/html/2611.24578v1/fig3_framework_d46.png"
+      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+      "authors": "Dehong Zheng, Tong Zhu, Yunkai Chai et al.",
+      "published": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.39694",
+      "raw_summary": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the same sequence, their KV representations may encode shared and recursion-specific information. By learning memory-sharing policies during pretraining, we find that under simulated storage pressure, early KV representations are broadly reused while intermediate representations remain useful. This motivates separating KV representations into a shared base and compact stage-specific latents. Extending base sharing across physical layers improves model quality while reducing KV storage. We propose Token-Anchored Latent Attention (TALA), which derives a single base latent from each token's initial representation, shares it across all layers and recursions, and complements it with compact stage latents. Each physical layer decodes the base and current stage into keys and values and adds them before attention. Compared with vanilla looped Transformers in equal-token pretraining, TALA achieves approximately 12times KV cache compression and uses 28.4% fewer training FLOPs, while attaining lower validation NLL and higher mean scores on commonsense and RULER-NIAH benchmarks. Our IsoFLOPs scaling experiments demonstrate consistent superiority over all three baselines across budgets, with no predicted crossover in fitted compute-optimal frontiers. Training trajectories show that TALA achieves 1.92times the training compute efficiency of vanilla looped Transformers at a matched training NLL. Its advantages grow under aggressive KV compression and extend to conventional Transformers. Our mechanistic analyses suggest that shared token latents absorb reusable token-specific matching functions, reducing representational redundancy and freeing stage latent capacity for contextual information."
     },
     {
-      "id": "paper-2611.29912",
+      "id": "paper-2611.38796",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
-      "authors": "Jiarui Guo, Jinkai Zhang, Yuanhong Yu et al.",
-      "published": "2026-11-23",
-      "url": "https://arxiv.org/abs/2611.29912",
-      "raw_summary": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multimodal large language models, while image--text records cannot be directly converted into executable geometric routes. To address these limitations, we propose SuperNav-1.5, an agentic navigation system equipped with a structured spatial memory constructed by the agent. The memory consists of an area-segmented occupancy map annotated with agent-maintained, map-grounded memory nodes. This map guides the agent toward unvisited areas and provides executable routes to known locations. For multi-session navigation, we introduce agent-guided relocalization, whereby the agent infers an area prior from current observations and stored memory records to constrain geometric matching and localize the robot within the stored map. Together, these designs enable efficient navigation across session and successive object goals. Experiments show that our method outperforms baselines on single-object, multi-object, and demand-driven navigation benchmarks, with particularly strong gains in path efficiency. Multi-session evaluation demonstrates that the constructed memory can be reused, while deployment on a real quadruped robot further shows the system's applicability. Project Page: https://zju3dv.github.io/SuperNav-1.5/",
-      "image": "https://arxiv.org/html/2611.29912v2/pipeline.png"
+      "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
+      "authors": "Yalun Zhu, Xuanzhang Liu, Cheng Wei et al.",
+      "published": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.38796",
+      "raw_summary": "Online medical consultations require clinical agents to gather evidence, address patient concerns, and coordinate care across multiple turns. We introduce TeleMedBench, a multi-turn, tool-use benchmark evaluating these capabilities across 996 cases: a public split of 579 cases from NEJM and BMJ case reports and MedEdPORTAL teaching materials (to be publicly released), and a private split of 417 de-identified real-world Chinese teleconsultations. Each case includes a structured patient script combining source-grounded clinical facts, a speaker profile, consultation context, supporting materials, and an explicit patient agenda -- extracted from real consultations, adapted from matched private consultations for case-report scenarios, or derived from MedEdPORTAL role-play guidelines. A patient simulator responds and expresses concerns based on this script, while a doctor agent gathers evidence through dialogue and interacts with an environment supporting information retrieval, structured assessment, and persistent management of orders, referrals, and follow-up plans. We benchmark 12 model families on the public split under text-only and multimodal settings, evaluating Clinical Decisions, Consultation Quality, and Tool Use independently, with Overall success requiring all three to pass. Results reveal a wide gap between clinical competence and end-to-end reliability: even the top configuration in our main public-split comparison achieves only a 23.4% Overall pass rate under multimodal input (22.4% text-only), as models strong on Clinical Decisions frequently falter on Tool Use. At the model level, more extensive questioning correlates with both higher Clinical Decisions pass rates and more moderately misleading or potentially harmful statements, showing that reliable clinical agents must jointly achieve sound care planning, accurate communication, and dependable execution."
     },
     {
-      "id": "paper-2611.25214",
+      "id": "paper-2611.39431",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
-      "authors": "Fangxu Yu, Tao Feng, Xuying Ning et al.",
-      "published": "2026-11-21",
-      "url": "https://arxiv.org/abs/2611.25214",
-      "raw_summary": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that are not supported by their observations, explore a narrow hypothesis space, and retain beliefs despite recognizing conflicting evidence. These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration. To this end, we propose Epistemic Compass (EpiCompass), a plug-and-play scaffold that maintains this state through an epistemic tree linking hypotheses, evidence, beliefs, and revisions. As an investigation progresses, EpiCompass reassesses the hypotheses explored against accumulated evidence and uses unresolved conflicts and unexplored directions to guide hypothesis generation. It selects candidates by anticipated epistemic gain, accounting for both refinement of existing hypotheses and expansion of the hypothesis space, and verifies the final conclusion against the accumulated evidence. Experimental results across three scientific discovery benchmarks and three LLM backbones demonstrate that EpiCompass consistently outperforms baselines, with further analyses showing reductions in errors of unsupported claims and failures to revise beliefs. Our code is available at https://github.com/tianyi-lab/EpiCompass.",
-      "image": "https://arxiv.org/html/2611.25214v2/main_arch.png"
+      "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
+      "authors": "Jingxiang Guo, Jiaqi Bai, Weize Li et al.",
+      "published": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.39431",
+      "raw_summary": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities. This emerging paradigm, termed agentic robotics, where coding agents write and refine code for robots, calls for a unified account of what agents decide and how their decisions affect robot performance. We introduce a taxonomy organized around three complementary roles: Agent as Actor, which directs robot behavior; Agent as Infrastructure, which constructs resources and directs development workflows; and Agent as Evolver, which revises and retains system changes through feedback. We synthesize the design trade-offs across these roles by examining observation access, action authority, and what execution can reuse. Moving model computation into development changes the balance between online adaptation and preparation cost, while the value of retained programs, memories, and components depends on how they affect later runs. We introduce RoboAgentLab, an open research platform that records robot execution, memory reuse, and feedback-informed software revision. We identify future directions in efficient agentic decision-making, reliable evaluation of retained improvements, and training agents to continue robotics research."
     },
     {
-      "id": "paper-2611.34703",
-      "type": "paper",
-      "source": "Hugging Face Daily",
-      "region": "海外",
-      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
-      "authors": "Jiacheng Zhang, Qixing Zhou, Haiyang Wang et al.",
-      "published": "2026-11-25",
-      "url": "https://arxiv.org/abs/2611.34703",
-      "raw_summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple task domains, thereby stabilizing training by balancing gradient contributions and mitigating off-policy effects. Along an orthogonal axis, Maco-RL further introduces Tri-Buffer Sampling (TBS) to allocate compute among samples with varying levels of mastery, promoting sustained frontier exploration while preserving acquired capabilities. Experiments on five benchmarks show Maco-RL raises Qwen3.5-27B's overall score from 43.6 to 54.2 and then to 60.1 with continual expansion, reaching the frontier held by Qwen3.8-27B, which is further pushed outward by +5.7. Maco-RL also outperforms single-task RL with less compute for policy updates. These results support MixRL as a practical and compute-efficient post-training approach with substantial potential to strengthen general agent capabilities.",
-      "image": "https://arxiv.org/html/2611.34703v2/expanserl-framework.png"
+      "id": "news-gh-1397177100",
+      "type": "news",
+      "source": "DeepSeek · GitHub",
+      "region": "国内",
+      "title": "deepseek-ai/dsh-libreoffice-kit",
+      "authors": "DeepSeek",
+      "published": "2026-12-01",
+      "url": "https://github.com/deepseek-ai/dsh-libreoffice-kit",
+      "raw_summary": "An internal component used by DeepSeek Harness"
     },
     {
       "id": "news-gh-1008713177",
@@ -67,9 +75,20 @@
       "region": "国内",
       "title": "QwenLM/qwen-code",
       "authors": "通义千问 Qwen",
-      "published": "2026-11-30",
+      "published": "2026-12-01",
       "url": "https://github.com/QwenLM/qwen-code",
       "raw_summary": "An open-source AI coding agent that lives in your terminal."
+    },
+    {
+      "id": "news-gh-1041478561",
+      "type": "news",
+      "source": "通义千问 Qwen · GitHub",
+      "region": "国内",
+      "title": "QwenLM/qwen-code-docs",
+      "authors": "通义千问 Qwen",
+      "published": "2026-12-01",
+      "url": "https://github.com/QwenLM/qwen-code-docs",
+      "raw_summary": "A documentation translation tool specifically designed for Qwen Code"
     },
     {
       "id": "news-gh-1246459259",
@@ -78,31 +97,9 @@
       "region": "国内",
       "title": "MoonshotAI/kimi-code",
       "authors": "月之暗面 Kimi",
-      "published": "2026-11-30",
+      "published": "2026-12-01",
       "url": "https://github.com/MoonshotAI/kimi-code",
       "raw_summary": "Kimi Code CLI  —  The Starting Point for Next-Gen Agents"
-    },
-    {
-      "id": "news-gh-1461128771",
-      "type": "news",
-      "source": "智源 BAAI · GitHub",
-      "region": "国内",
-      "title": "FlagOpen/HumanCOIN-DataManager",
-      "authors": "智源 BAAI",
-      "published": "2026-11-30",
-      "url": "https://github.com/FlagOpen/HumanCOIN-DataManager",
-      "raw_summary": " a web portal for finding, previewing and downloading HumanCOIN datasets"
-    },
-    {
-      "id": "news-gh-1333065091",
-      "type": "news",
-      "source": "DeepSeek · GitHub",
-      "region": "国内",
-      "title": "deepseek-ai/deepseek-harness",
-      "authors": "DeepSeek",
-      "published": "2026-11-28",
-      "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "raw_summary": "DeepSeek Harness: Everything is a Plugin."
     }
   ]
 }
