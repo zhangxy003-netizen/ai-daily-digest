@@ -1,105 +1,104 @@
 {
-  "fetched_at": "2026-12-01",
+  "fetched_at": "2026-12-02",
   "items": [
     {
-      "id": "paper-2611.41879",
+      "id": "paper-2612.00750",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-      "authors": "Dong Chen, Shuai Ge, Yu Fu et al.",
+      "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+      "authors": "Sixue Xing, Kerui Wu, Haoyu He et al.",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.00750",
+      "raw_summary": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on. With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam-Lite, a benchmark of theoretical computer science research, and finds a transaction scheduling program whose makespan is below the best published result. Beyond benchmarks, Group Evolution designed an algorithm for adversarial bandits with polylogarithmic memory with an optimal (up to a polylogarithmic factor) expected regret of mathcal{O}(nT) and passed the Lean kernel check. This directly resolves a frontier learning theory open problem listed by from SODA 2026, demonstrating the potential of advancing the frontier of real-world scientific discovery. Compared with baselines, our system resolves this open problem in one 15.6-hour run, while no baseline, including frontier agents like GPT-6 Astra with Codex, reaches this bound within 24 hours. The code of this paper is available at https://github.com/xingsixue123/Group-Evolution"
+    },
+    {
+      "id": "paper-2611.39630",
+      "type": "paper",
+      "source": "Hugging Face Daily",
+      "region": "海外",
+      "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
+      "authors": "Paul Gavrikov, Arnas Uselis, Jovita Lukasik et al.",
+      "published": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.39630",
+      "raw_summary": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a natural way to steer such biases. We investigate the opportunities and limits of this approach. We build a controlled behavioral test bed of seven cue conflicts across spatial, chromatic, spectral, and semantic features, in which each cue supports a different class. Across open-weight VLMs, biases vary widely and often differ from those of human observers. Targeted prompts indeed steer some biases almost perfectly in either direction, e.g., the bias toward overlaid text to over 98%, while failing on others. In-context learning is almost never effective. Probes show that several of the cues that resist prompting are only weakly decodable from the visual tokens, which creates a bottleneck for steering through prompting. To steer beyond it, we propose learnable steering tokens injected into the frozen vision encoder. They steer foreground-background and spatial-frequency biases to 87-99%, where prompting reaches at most 68% on the same models. Project: https://paulgavrikov.github.io/cuelimits"
+    },
+    {
+      "id": "paper-2612.01514",
+      "type": "paper",
+      "source": "Hugging Face Daily",
+      "region": "海外",
+      "title": "Mighty Models, Terrible Teammates",
+      "authors": "George Kaissis, Florian A. Hölzl",
+      "published": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.01514",
+      "raw_summary": "Today's leading AI models excel at solo problem-solving, yet collaborative work still breaks down over poor communication and under-informing, a friction human users increasingly feel and downstream models suffer from directly. Pairing seven frontier models across four collaborative engineering tasks with private constraints (702 live episodes, 4,042 pairwise teammate preferences and 2,560 mid-task dropout handoffs), we isolate under-informing (giving a partner less information than the exchange requires), even on runs that finish at a perfect 1.00 score. Standard task scores, isolated post-task ratings and retention checks stay near 100%, whereas anonymised peer preference drops sharply and mid-task takeovers collapse when an upstream model omits its private rules (inside GPT-6.2 Astra's own runs, from 100.0% to 45.6%, p = 0.0005). Controlled transcript crossovers confirm that peer models respond to omitted task-critical rules (+24.6 percentage points, p = 0.0023) rather than warm-versus-blunt tone (0/96 order-consistent flips, p = 1.000) or length-matched public recaps (p = 1.000). Both under-informing and verbosity are contagious across speakers, creating a clean Pareto frontier where concise, proactive teammates enable low-cost worker models to match frontier takeover reliability while curbing partner compute overhead."
+    },
+    {
+      "id": "paper-2611.39870",
+      "type": "paper",
+      "source": "Hugging Face Daily",
+      "region": "海外",
+      "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+      "authors": "Changsheng Zhao, Ernie Chang, Zechun Liu et al.",
+      "published": "2026-11-28",
+      "url": "https://arxiv.org/abs/2611.39870",
+      "raw_summary": "Recent advances in agentic models are expanding the role of language models from reasoning and responding to interacting with applications and acting on behalf of users. Bringing this transition to on-device intelligence requires developing reliable agentic capabilities within stringent memory and computational budgets. Existing work, however, either develops proprietary construction recipes for large-scale models or optimizes post-training in isolation, leaving the end-to-end training of small agentic models poorly understood. We show that downstream agentic performance is strongly conditioned on the capabilities and behavioral support established during pre-training; post-training sharpens what the base model can already express, but does not reliably recover what it cannot. We recursively optimize pre-training and mid-training data mixtures through influence-based selection and performance feedback, introducing synthetic cross-domain bridge data to mitigate capability competition. We identify sampling lift as an early indicator of post-training potential and develop a readiness predictor to anticipate diminishing returns from pre-training. During post-training, joint supervision accommodates the distinct reasoning patterns of single-turn deliberation and multi-turn agentic interaction. We further identify structural and trajectory distribution alignment during SFT as critical to effective on-policy distillation, motivating chat protocol adaptation and teacher rewriting from both initial prompts and student-induced intermediate states. Together, these findings establish an end-to-end training recipe for compact agentic models. Trained from scratch with only 1.2T pre-training tokens, our 2.5B model achieves the best performance on AIME'24, LiveCodeBench, and other tasks among evaluated models up to 7.3B parameters, with a substantial 15.3-percentage-point lead on SWE-Bench Verified."
+    },
+    {
+      "id": "paper-2612.00565",
+      "type": "paper",
+      "source": "Hugging Face Daily",
+      "region": "海外",
+      "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+      "authors": "Vikash Singh, Debargha Ganguly, Weicong Chen et al.",
       "published": "2026-11-29",
-      "url": "https://arxiv.org/abs/2611.41879",
-      "raw_summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as systems in which one or more models operate within an associated agent harness. We then categorize mechanisms for improving agent capabilities by the depth of experience-driven change in these systems, distinguishing within-task adaptation, self-evolution, and recursive self-improvement (RSI). For each level, we review representative methods across visual understanding, generation, computer use, and embodied interaction, examining their sources of experience, targets of change, and underlying mechanisms. Relevant benchmarks and evaluation protocols are also summarized, providing a reference for evaluating visual agents across diverse tasks and settings. To support further research, resources are available at http://visual-agent-survey.github.io",
-      "image": "https://arxiv.org/html/2611.41879v1/DNA.png"
+      "url": "https://arxiv.org/abs/2612.00565",
+      "raw_summary": "A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. We introduce Policy-Constrained Causal Repair, a guardrail that evaluates multi-step recovery plans rather than isolated calls. It discards any plan that can violate policy on any branch, uses randomized logs to bound all candidate risks simultaneously so guarantees survive selection, and enforces the closest certified plan across subsequent turns. Across exact environments, our certificates achieve a 0% false-certification rate, while plan enforcement prevents the 3.7times-7times risk violations of single-call approvals. On 600 paired held-out telecom episodes with ambiguous timeouts across five agents, our certified plans eliminate all 56 duplicate-write harms of the nearest compliant repair and raise safe completion from 72.8% to 80.7%."
     },
     {
-      "id": "paper-2611.37452",
-      "type": "paper",
-      "source": "Hugging Face Daily",
+      "id": "news-7290772",
+      "type": "news",
+      "source": "OpenAI",
       "region": "海外",
-      "title": "When Does Temporal Grounding Help Video Reasoning?",
-      "authors": "Yan Shu, Thomas De Min, Moreno D'Incà et al.",
-      "published": "2026-11-26",
-      "url": "https://arxiv.org/abs/2611.37452",
-      "raw_summary": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by introducing ReliaNeedle, a controlled needle-in-a-haystack benchmark whose answers require the visual evidence inside the annotated span. To measure reliance without ground-truth span annotations, we introduce ReGAP, which compares the confidence change after deleting the predicted span with that after deleting equally long random segments, and validate it on ReliaNeedle. Despite strong results on standard metrics, most TGR models rely on their predicted spans less than their pretrained backbones do. We trace this weakness to training data and recipes. For the data, we introduce RelyGen to annotate VideoQA pairs with correctly located, necessary evidence spans; training on just 20k such samples more than doubles ReGAP. Our training analysis shows that supervised initialization is needed to couple answering with localization. Subsequent reinforcement learning with a grounding-only reward improves both reliance and accuracy, whereas rewarding answers erodes reliance. Finally, better temporal grounding improves accuracy only for high-reliance models, showing that temporal grounding helps video reasoning only when the answer relies on it."
+      "title": "Bringing dots to more people in ChatGPT",
+      "authors": "OpenAI",
+      "published": "2026-12-02",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "raw_summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
     },
     {
-      "id": "paper-2611.39694",
-      "type": "paper",
-      "source": "Hugging Face Daily",
+      "id": "news-25688401",
+      "type": "news",
+      "source": "Hugging Face",
       "region": "海外",
-      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
-      "authors": "Dehong Zheng, Tong Zhu, Yunkai Chai et al.",
-      "published": "2026-11-28",
-      "url": "https://arxiv.org/abs/2611.39694",
-      "raw_summary": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the same sequence, their KV representations may encode shared and recursion-specific information. By learning memory-sharing policies during pretraining, we find that under simulated storage pressure, early KV representations are broadly reused while intermediate representations remain useful. This motivates separating KV representations into a shared base and compact stage-specific latents. Extending base sharing across physical layers improves model quality while reducing KV storage. We propose Token-Anchored Latent Attention (TALA), which derives a single base latent from each token's initial representation, shares it across all layers and recursions, and complements it with compact stage latents. Each physical layer decodes the base and current stage into keys and values and adds them before attention. Compared with vanilla looped Transformers in equal-token pretraining, TALA achieves approximately 12times KV cache compression and uses 28.4% fewer training FLOPs, while attaining lower validation NLL and higher mean scores on commonsense and RULER-NIAH benchmarks. Our IsoFLOPs scaling experiments demonstrate consistent superiority over all three baselines across budgets, with no predicted crossover in fitted compute-optimal frontiers. Training trajectories show that TALA achieves 1.92times the training compute efficiency of vanilla looped Transformers at a matched training NLL. Its advantages grow under aggressive KV compression and extend to conventional Transformers. Our mechanistic analyses suggest that shared token latents absorb reusable token-specific matching functions, reducing representational redundancy and freeing stage latent capacity for contextual information."
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "authors": "Hugging Face",
+      "published": "2026-12-02",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "raw_summary": ""
     },
     {
-      "id": "paper-2611.38796",
-      "type": "paper",
-      "source": "Hugging Face Daily",
+      "id": "news-40803151",
+      "type": "news",
+      "source": "Hugging Face",
       "region": "海外",
-      "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
-      "authors": "Yalun Zhu, Xuanzhang Liu, Cheng Wei et al.",
-      "published": "2026-11-27",
-      "url": "https://arxiv.org/abs/2611.38796",
-      "raw_summary": "Online medical consultations require clinical agents to gather evidence, address patient concerns, and coordinate care across multiple turns. We introduce TeleMedBench, a multi-turn, tool-use benchmark evaluating these capabilities across 996 cases: a public split of 579 cases from NEJM and BMJ case reports and MedEdPORTAL teaching materials (to be publicly released), and a private split of 417 de-identified real-world Chinese teleconsultations. Each case includes a structured patient script combining source-grounded clinical facts, a speaker profile, consultation context, supporting materials, and an explicit patient agenda -- extracted from real consultations, adapted from matched private consultations for case-report scenarios, or derived from MedEdPORTAL role-play guidelines. A patient simulator responds and expresses concerns based on this script, while a doctor agent gathers evidence through dialogue and interacts with an environment supporting information retrieval, structured assessment, and persistent management of orders, referrals, and follow-up plans. We benchmark 12 model families on the public split under text-only and multimodal settings, evaluating Clinical Decisions, Consultation Quality, and Tool Use independently, with Overall success requiring all three to pass. Results reveal a wide gap between clinical competence and end-to-end reliability: even the top configuration in our main public-split comparison achieves only a 23.4% Overall pass rate under multimodal input (22.4% text-only), as models strong on Clinical Decisions frequently falter on Tool Use. At the model level, more extensive questioning correlates with both higher Clinical Decisions pass rates and more moderately misleading or potentially harmful statements, showing that reliable clinical agents must jointly achieve sound care planning, accurate communication, and dependable execution."
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "authors": "Hugging Face",
+      "published": "2026-12-02",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "raw_summary": ""
     },
     {
-      "id": "paper-2611.39431",
-      "type": "paper",
-      "source": "Hugging Face Daily",
-      "region": "海外",
-      "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
-      "authors": "Jingxiang Guo, Jiaqi Bai, Weize Li et al.",
-      "published": "2026-11-28",
-      "url": "https://arxiv.org/abs/2611.39431",
-      "raw_summary": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities. This emerging paradigm, termed agentic robotics, where coding agents write and refine code for robots, calls for a unified account of what agents decide and how their decisions affect robot performance. We introduce a taxonomy organized around three complementary roles: Agent as Actor, which directs robot behavior; Agent as Infrastructure, which constructs resources and directs development workflows; and Agent as Evolver, which revises and retains system changes through feedback. We synthesize the design trade-offs across these roles by examining observation access, action authority, and what execution can reuse. Moving model computation into development changes the balance between online adaptation and preparation cost, while the value of retained programs, memories, and components depends on how they affect later runs. We introduce RoboAgentLab, an open research platform that records robot execution, memory reuse, and feedback-informed software revision. We identify future directions in efficient agentic decision-making, reliable evaluation of retained improvements, and training agents to continue robotics research."
-    },
-    {
-      "id": "news-gh-1397177100",
+      "id": "news-gh-936473202",
       "type": "news",
       "source": "DeepSeek · GitHub",
       "region": "国内",
-      "title": "deepseek-ai/dsh-libreoffice-kit",
+      "title": "deepseek-ai/FlashMLA",
       "authors": "DeepSeek",
-      "published": "2026-12-01",
-      "url": "https://github.com/deepseek-ai/dsh-libreoffice-kit",
-      "raw_summary": "An internal component used by DeepSeek Harness"
-    },
-    {
-      "id": "news-gh-1008713177",
-      "type": "news",
-      "source": "通义千问 Qwen · GitHub",
-      "region": "国内",
-      "title": "QwenLM/qwen-code",
-      "authors": "通义千问 Qwen",
-      "published": "2026-12-01",
-      "url": "https://github.com/QwenLM/qwen-code",
-      "raw_summary": "An open-source AI coding agent that lives in your terminal."
-    },
-    {
-      "id": "news-gh-1041478561",
-      "type": "news",
-      "source": "通义千问 Qwen · GitHub",
-      "region": "国内",
-      "title": "QwenLM/qwen-code-docs",
-      "authors": "通义千问 Qwen",
-      "published": "2026-12-01",
-      "url": "https://github.com/QwenLM/qwen-code-docs",
-      "raw_summary": "A documentation translation tool specifically designed for Qwen Code"
-    },
-    {
-      "id": "news-gh-1246459259",
-      "type": "news",
-      "source": "月之暗面 Kimi · GitHub",
-      "region": "国内",
-      "title": "MoonshotAI/kimi-code",
-      "authors": "月之暗面 Kimi",
-      "published": "2026-12-01",
-      "url": "https://github.com/MoonshotAI/kimi-code",
-      "raw_summary": "Kimi Code CLI  —  The Starting Point for Next-Gen Agents"
+      "published": "2026-12-02",
+      "url": "https://github.com/deepseek-ai/FlashMLA",
+      "raw_summary": "FlashMLA: Efficient Multi-head Latent Attention Kernels"
     }
   ]
 }
