@@ -1,64 +1,86 @@
 {
-  "fetched_at": "2026-12-09",
+  "fetched_at": "2026-12-10",
   "items": [
     {
-      "id": "paper-2612.13303",
+      "id": "paper-2612.05870",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
-      "authors": "Zhou Ziheng, Demetri Terzopoulos, Ying Nian Wu",
-      "published": "2026-12-07",
-      "url": "https://arxiv.org/abs/2612.13303",
-      "raw_summary": "Levent Alpoge's Lean proof of the Riemann Hypothesis, written with Claude, is a breakthrough that a computer has checked, yet no person can read it: about 71k lines of code and 30k declarations. We want mathematicians to grasp how it proves the Riemann Hypothesis, its key ideas and how they fit together, while still being able to follow any step correctly when they need to. Our starting point is that understanding is compression for a particular reader. Writing this as a rate distortion problem, we identify four choices that must be made before any compression counts as an explanation: in what language, for which reader, at what level of detail, and how much at a time. We set the reader to be a mathematics graduate student, simulated by AI models when we test the explanations, and compress the proof twice. The first compression breaks it into digestible units, the Proof Breakdown: 113 theorems, each summed up in one paragraph from which a model can rebuild its proof, and each written out in full and checked by rebuilding it in Lean. The second, built on the first, is global, the Proof Roadmap: seven boxes that walk through the whole argument at a glance, explain the steps no one would guess, and link each box to the theorems behind it. Along the way, the Lean check found 32 minor issues in the original's names and documentation, none of them a logical error that affect correctness."
+      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "authors": "Anna Borisiuk, Andrey Savchenko, Alexander Panchenko et al.",
+      "published": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.05870",
+      "raw_summary": "Unlearning benchmarks check whether a model stops producing target facts, which cannot separate removed from hidden knowledge. We show that the cost of relearning can tell them apart. The Erasure Index (EI) divides the steps to relearn forgotten facts by the steps the model needed before unlearning to learn invented facts. We audit three model families (4B to 8B), six methods and three factual question-answering benchmarks, after fine-tuning each model to answer the forget and retain facts. Where this can be settled, facts are hidden, not removed. On TOFU, checkpoints that forget cleanly relearn facts in 16-31% of the steps a model trained without them needs. Training on half the forgotten facts restores some of the other half, and repeating the question lifts one checkpoint's forget recall from 0.08 to 0.78. Of the 24 configurations that forget cleanly at every seed, 15 relearn faster than a small invented set is learned, at all seeds. The others relearn more slowly at some or all seeds, but none shows removal: their cost comes with factors such as instability under data shuffling or a diverging optimizer. On RWKU, all four single-seed results that look like erasure come with broken generation, so high relearning cost alone does not show erasure.",
+      "image": "https://arxiv.org/html/2612.05870v1/figg_1.png"
     },
     {
-      "id": "paper-2612.09718",
+      "id": "paper-2612.15486",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
-      "authors": "Ruowen Zhao, Rongxu Cui, Jingrui Pang et al.",
-      "published": "2026-12-05",
-      "url": "https://arxiv.org/abs/2612.09718",
-      "raw_summary": "Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human demonstrations offer a scalable source of supervision, but are often noisy and suboptimal for dexterous robot learning. To address this issue, we develop an efficient data curation pipeline that transforms raw human data into high-quality dexterous manipulation demonstrations through filtering, retargeting, alignment and hierarchical language annotation. Building on this dataset, we present DexWAM, a general world action model pretrained on over 50K hours of egocentric human data within a unified representation space and fine-tuned for downstream dexterous robot control. We further introduce post-training strategies, including multi-view adaptation, random wrist-view dropout, and training-time RTC, to reduce the observation mismatch and enable smooth real-time execution. Extensive experiments on diverse in-domain and out-of-domain tasks show that DexWAM consistently outperforms strong baselines and generalizes well to unseen scenes. Our results validate the effectiveness of large-scale egocentric human pre-training for learning generalist dexterous robot policies with limited robot supervision.",
-      "image": "https://arxiv.org/html/2612.09718v1/pipeline.png"
+      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "authors": "Jisang Han, Pedro Vélez, Mehdi S. M. Sajjadi et al.",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.15486",
+      "raw_summary": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines the representation of a frozen, pretrained reconstruction model and thereby enabling fine-grained high-resolution reconstruction. Our core innovation is to decouple high-resolution spatial detail from multi-frame reasoning, by injecting features from a frozen 2D foundation model into intermediate encoder blocks. This enables the frozen decoder to read out sharp, high-resolution geometry without costly retraining and bypassing the need for scarce and expensive high-resolution 3D and 4D data. Applied to D4RT and without additional high-resolution supervision, CROSSBOW improves video depth and point map accuracy, yielding remarkably sharp geometry that recovers thin structures, separates visually similar surfaces, and delineates clean object boundaries against the sky.",
+      "image": "https://arxiv.org/html/2612.15486v1/architecture_crossbow4.png"
     },
     {
-      "id": "paper-2612.13005",
+      "id": "paper-2612.15485",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
-      "authors": "Minkyung Kwon, Youngjin Shin, Jooho Son et al.",
-      "published": "2026-12-07",
-      "url": "https://arxiv.org/abs/2612.13005",
-      "raw_summary": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It generates a city in overlapping chunks, first generating voxel occupancy from the input views, then a textured mesh within occupied voxels, and assembles the chunks into a complete mesh. Its main component, Masked Voxel Completion, trains the generative model to recover masked voxel tokens from the unmasked ones, so it learns to complete unobserved regions behind tall buildings. A geometry-anchored shortcut feeds the noisy latent and the observed geometry of every token to the decoder. Geo-Semantic Conditioning provides each chunk of a fixed metric size with a point cloud and image features aggregated from the input views. We train on real aerial images paired with city meshes, supplemented with synthetic data from public city models. On three cities unseen during training, MetroMesh reduces the Chamfer distance by 26-66% over the best baseline per city in the extremely sparse setting, and its distilled variant runs 1.2-2.0x faster than 2DGS.",
-      "image": "https://arxiv.org/html/2612.13005v1/Dataset_overview.png"
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "authors": "Yeji Choi, Paul Hyunbin Cho, Claire Kim et al.",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.15485",
+      "raw_summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, performed directly in the representation space of a 3D foundation model. Our key insight is that this space inherently supports both identifying the distractor-corrupted tokens and retrieving the occluded content from other views. DiFF3R learns a flow-matching model that transports the features of each view toward their distractor-free counterparts, requiring no distractor masks at inference. A novel-view synthesis branch and distractor-aware supervised contrastive loss aid cross-view completion, while token-wise adaptive inference enables efficient sampling. We also construct Distract3D, a paired clean-distractor dataset where inserted objects act as transient distractors or as static objects, forcing the model to distinguish them by cross-view consistency. Experiments on real-world distractor benchmarks demonstrate the effectiveness of DiFF3R.",
+      "image": "https://arxiv.org/html/2612.15485v1/Fig3_overview.png"
     },
     {
-      "id": "paper-2612.13700",
+      "id": "paper-2612.15488v1",
       "type": "paper",
-      "source": "Hugging Face Daily",
+      "source": "arXiv · cs.AI",
       "region": "海外",
-      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-      "authors": "Mengting Chen, Zuan Gao, Taihang Hu et al.",
-      "published": "2026-12-07",
-      "url": "https://arxiv.org/abs/2612.13700",
-      "raw_summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
-      "image": "https://arxiv.org/html/2612.13700v1/framework_v2w.png"
+      "title": "On the science of autonomous research and discovery I",
+      "authors": "Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada et al.",
+      "published": "2026-12-09",
+      "url": "http://arxiv.org/abs/2612.15488v1",
+      "raw_summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details of the task and agent, monitor the idea diversity of solutions, and tune the task structure from fully sequential to fully parallelizable. We (empirically and theoretically) find that continual learning monotonically increases up to a certain time and compute scale, after which it saturates and switches to an extremal value behavior, where growth is driven by generation of novel ideas. Looking into where fresh ideas are generated, we define core diversity metrics that allow us to measure diversity collapse and cluster ideas into identifiable families. Finally, we characterize multiagent acceleration by a tradeoff between computational cost and time and show that compute efficiency and acceleration exhibit a power law scaling with the agent count. In our synthetic model, we find that a tuned single agent is almost always more compute efficient than a multiagent team, while the computational cost of acceleration from parallelization depends on the communication pattern, agent strategy, and the task."
     },
     {
-      "id": "paper-2612.09674",
+      "id": "paper-2612.14375",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
-      "authors": "Yatai Ji, Shanlin Sun, Tian Xie et al.",
-      "published": "2026-12-05",
-      "url": "https://arxiv.org/abs/2612.09674",
-      "raw_summary": "Unified multimodal models aim to understand, generate, and edit visual content within a single network, so that the same visual knowledge can support perception, reasoning, and synthesis. In practice, however, understanding and generation place different demands on a shared backbone: understanding emphasizes high-level semantics, whereas generation requires fine-grained spatial detail. In our gradient analysis, the two tasks show little conflict in their optimization directions, as their gradients remain nearly orthogonal. The conflict lies instead in their competing demands on the shared network: the two tasks prefer different depths and compete for the same feed-forward capacity. Based on these observations, we present Fuxi, a unified model that coordinates the two tasks at three levels, keeping a shared backbone while giving understanding and generation tokens their own pathways. At the depth level, Role-Queried Attention Residuals let understanding and generation tokens adaptively fuse features from different depths for their respective functions. At the width level, Role-Pooled Mixture-of-Experts provide separate understanding and generation expert pools to allocate capacity to each task. At the representation level, an End-to-End Unified VAE trains the autoencoder inside the model, so that a single latent space shaped by understanding and reconstruction serves every task. With one backbone and shared visual representations, Fuxi handles image understanding, generation, and editing; each of the three modules improves both understanding and generation, and the full model achieves strong performance across a wide range of understanding and generation benchmarks.",
-      "image": "https://arxiv.org/html/2612.09674v1/fuxi_architecture_v13.png"
+      "title": "A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",
+      "authors": "Wenqi Guo, Kuan-Hao Huang, Jiayi Xu",
+      "published": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.14375",
+      "raw_summary": "Text-to-image (T2I) models tuned for mainstream beauty often block users from making raw or ``ugly'' (anti-aesthetic) images, a form of aesthetic censorship. Existing fixes need negative prompts or model edits, which many APIs and distilled models do not support. We build ACC-Bench (17 anti-aesthetic dimensions) and A^2-R1, a prompt rewriter trained with reinforcement learning (DAPO) to turn user requests into positive-only prompts for a frozen generator. On Z-Image-Turbo, A^2-R1 gets the highest dimension score (4.124) and lowest HPSv3 (7.898), beating base rewriters and fixed negative guidance (NAG) on anti-aesthetic strength; pairing it with NAG brings further gains where supported. It also generalizes to unseen styles, transfers across generators to varying degrees, and does not spontaneously generate unsafe images.",
+      "image": "https://arxiv.org/html/2612.14375v1/A2R1.png"
+    },
+    {
+      "id": "news-82863170",
+      "type": "news",
+      "source": "Hugging Face",
+      "region": "海外",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "authors": "Hugging Face",
+      "published": "2026-12-10",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "raw_summary": ""
+    },
+    {
+      "id": "news-gh-1421825221",
+      "type": "news",
+      "source": "DeepSeek · GitHub",
+      "region": "国内",
+      "title": "deepseek-ai/DeepInfer",
+      "authors": "DeepSeek",
+      "published": "2026-12-10",
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "raw_summary": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models"
     },
     {
       "id": "news-gh-1008713177",
@@ -67,7 +89,7 @@
       "region": "国内",
       "title": "QwenLM/qwen-code",
       "authors": "通义千问 Qwen",
-      "published": "2026-12-09",
+      "published": "2026-12-10",
       "url": "https://github.com/QwenLM/qwen-code",
       "raw_summary": "An open-source AI coding agent that lives in your terminal."
     },
@@ -78,31 +100,9 @@
       "region": "国内",
       "title": "MoonshotAI/kimi-code",
       "authors": "月之暗面 Kimi",
-      "published": "2026-12-09",
+      "published": "2026-12-10",
       "url": "https://github.com/MoonshotAI/kimi-code",
       "raw_summary": "Kimi Code CLI  —  The Starting Point for Next-Gen Agents"
-    },
-    {
-      "id": "news-22802356",
-      "type": "news",
-      "source": "OpenAI",
-      "region": "海外",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "authors": "OpenAI",
-      "published": "2026-12-08",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "raw_summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
-    },
-    {
-      "id": "news-72667488",
-      "type": "news",
-      "source": "OpenAI",
-      "region": "海外",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "authors": "OpenAI",
-      "published": "2026-12-08",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "raw_summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
     }
   ]
 }
