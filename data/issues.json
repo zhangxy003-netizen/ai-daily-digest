@@ -1,6 +1,11 @@
 {
   "issues": [
     {
+      "date": "2026-12-11",
+      "issue_no": 180,
+      "count": 9
+    },
+    {
       "date": "2026-12-10",
       "issue_no": 179,
       "count": 9
@@ -896,6 +901,6 @@
       "count": 9
     }
   ],
-  "latest": "2026-12-10",
-  "total_issues": 179
+  "latest": "2026-12-11",
+  "total_issues": 180
 }
