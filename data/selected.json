@@ -1,74 +1,63 @@
 {
-  "fetched_at": "2026-12-24",
+  "fetched_at": "2026-12-25",
   "items": [
     {
-      "id": "paper-2612.15424",
+      "id": "paper-2612.39766",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
-      "authors": "Yuanhao Ban, Hengguang Zhou, Jiaqi Feng et al.",
-      "published": "2026-12-08",
-      "url": "https://arxiv.org/abs/2612.15424",
-      "raw_summary": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder, allowing models to reason over modalities they were never trained on: GPT-6-Astra, which cannot accept audio input, achieves 62% accuracy on a video-audio question answering subtask, comparable to the performance of the native multimodal model Gemini 4 Argon at 64%. OmniSyntax also enhances cross-modal fusion: for GPT-6-Astra, it outperforms the original context by 3.0, 4.0 and 16.7 points on image-table, image-3D and image-robot-state fusion, respectively. Together, these results establish executable code as a unified, universal, inspectable medium for multimodal perception and fusion."
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al.",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.39766",
+      "raw_summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
+      "image": "https://arxiv.org/html/2612.39766v1/fig01overview.png"
     },
     {
-      "id": "paper-2612.30987",
+      "id": "paper-2612.34004",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
-      "authors": "Mengqi He, Xin Shen, Xinyu Tian et al.",
-      "published": "2026-12-17",
-      "url": "https://arxiv.org/abs/2612.30987",
-      "raw_summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether open models can provide a reusable low-dimensional interface for a stricter setting: one calibration on a closed target, followed by reuse of the same multimodal carrier on unseen requests. We propose UniCal, which first aligns refusal and compliance structure from heterogeneous surrogates into a shared coordinate space and tests whether the learned coordinates predict refusal and compliance behavior under leave-one-model-out registration. A coordinate-conditioned generator then maps a fixed benign seed and a low-dimensional coordinate to a request-independent image and text carrier. For a new target, the pretrained generator is frozen and only a sparse coordinate offset is selected through an evaluator-mediated three-way decision-label interface. The selected carrier is then reused without per-request updates. Across the five coordinate-pool models, UniCal attains 89.6% mean strict success under one-time decision-label adaptation. Without any target-side calibration, the same surrogate-prepared carrier transfers to the two external unseen architectures with 80.1% strict success on Molmo and 77.9% on Phi-Vision. On closed targets, independently calibrating each dated API evaluation yields 81.7% mean strict success, retains 93.5% benign utility, and amortizes the 192-query calibration after eight reused requests against label-only Random Search.",
-      "image": "https://arxiv.org/html/2612.30987v1/Unical_framework_d925_t916.png"
-    },
-    {
-      "id": "paper-2612.35112",
-      "type": "paper",
-      "source": "Hugging Face Daily",
-      "region": "海外",
-      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-      "authors": "Huihui Xu, Lei Chen, Pengcheng Chen et al.",
+      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+      "authors": "Heqing Yang, Yang Yi, Zitong Bai et al.",
       "published": "2026-12-20",
-      "url": "https://arxiv.org/abs/2612.35112",
-      "raw_summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically decide whether the edited library is kept or rolled back. An outer proposer further revises the strategy that guides later step proposers, which lets the evolution mechanism evolve itself. The engine also guards against fitting plugins to individual tasks and isolates roles and services. Evolved with Qwen3.8-27B, med-e1 consistently improves the agent on MedXpertQA, HealthBench Professional, and MentalHealthBench over the same agent without plugins. The evolved plugins also transfer to base models from several other model families. These results show that integrating generalizable medical plugins is an effective way to improve the performance of medical agents. We release the engine and the plugin library, and hope to build an open ecosystem of action infrastructure for medical agents together with the community."
+      "url": "https://arxiv.org/abs/2612.34004",
+      "raw_summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived from real human activities to help embodied intelligence transfer from the laboratory to the real-world works. In the few-shot track, we fine-tune models on 10 human demonstrations for each of 95 tasks. The zero-shot track provides no demonstrations. In the ICL track, the model observes one human or robot demonstration at test time without updating its parameters. Beyond success rate, EmbodiGrade measures safety score, execution quality, latency, and Inertia-Weighted Displacement Error (IWDE), an open-loop metric that matches closed-loop model rankings with a Pearson correlation of above 0.90 on both simulation and real-robot datasets. Evaluating 21 models in controlled generalization settings, EmbodiGrade-Lab identifies new object positions and actions as the most challenging dimensions, whereas background, camera, and embodiment perturbations are handled comparatively well. EmbodiGrade-Real shows that real-world tasks remain demanding for VLM agents in terms of completion, safety and efficiency. Further, we verify the validity of human-data scaling, whose gains come from visual supervision together with data curation to enlarge the data pool from lower-quality data.",
+      "image": "https://arxiv.org/html/2612.34004v1/figures/pretrain_model_ablation.png"
     },
     {
-      "id": "paper-2605.10764",
+      "id": "paper-2612.38888",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
-      "authors": "Mengqi He, Xinyu Tian, Xin Shen et al.",
+      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+      "authors": "Thomas De Min, Dawid J. Kopiczko, Stéphane Lathuilière et al.",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.38888",
+      "raw_summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts' recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when aggregate accuracy remains relatively stable. Although changes in the underlying probability of recalling each fact largely explain the magnitude of these fluctuations, sampling variability alone produces a large share of disappearances and reappearances. Thus, we show that prior methods can substantially overestimate persistent knowledge loss. Finally, we derive a certified lower bound on factual knowledge loss, measured in bits. We show that our metric is more consistent than existing ones and can be easily extended to account for recall fluctuations."
+    },
+    {
+      "id": "paper-2612.32044",
+      "type": "paper",
+      "source": "Hugging Face Daily",
+      "region": "海外",
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "authors": "Chengxiang Huang, Haopeng Zhang, Yuzhe Han et al.",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.32044",
+      "raw_summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro."
+    },
+    {
+      "id": "paper-2612.35524",
+      "type": "paper",
+      "source": "Hugging Face Daily",
+      "region": "海外",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "authors": "Hao Fei, Mingyang Hao, Tianjie Ju et al.",
       "published": "2026-12-20",
-      "url": "https://arxiv.org/abs/2605.10764",
-      "raw_summary": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting doubt on the feasibility of transferable multimodal jailbreaks. We revisit this conclusion under an untargeted response-form threat model: the harmful textual instruction is kept unchanged, while no fixed prefix or response pattern is enforced. Our preliminary experiment reveals that refusal behavior concentrates at high-entropy tokens during autoregressive decoding, and non-refusal tokens already carry substantial probability mass among the top-ranked candidates before attack. Motivated by this finding, we propose Untargeted Jailbreak via Entropy Maximization (UJEM)-KL, a lightweight attack that maximizes entropy at these decision tokens to flip refusal outcomes, while stabilizing the remaining low-entropy positions to preserve usable generation. Across three VLMs and two safety benchmarks, UJEM-KL achieves competitive white-box attack success rates and consistently improves transferability, while remaining effective under representative defenses. Supplementary evaluations on larger open-source variants and GPT-4o preserve the same relative advantage over more constrained objectives. Our experimental results suggest that overly constrained optimization objectives are an important, yet frequently overlooked, bottleneck to transferable VLM jailbreaks.",
-      "image": "https://arxiv.org/html/2605.10764v4/case_study_final.png"
-    },
-    {
-      "id": "paper-2612.37522",
-      "type": "paper",
-      "source": "Hugging Face Daily",
-      "region": "海外",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "authors": "Douyu Wu, Yinghua Hong, Gengxiong Zhuang et al.",
-      "published": "2026-12-21",
-      "url": "https://arxiv.org/abs/2612.37522",
-      "raw_summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning method, or learning paradigm in isolation rather than comparing how systems coordinate. That comparison is pressing as module boundaries blur: robot-use agents issue motion commands via tools or code, learned policies assist task planning, and whole-body controllers handle more coordinated motion. Reviewing wheeled, legged, and hybrid robots, we ask how coordination responsibilities should be distributed across a system, distinguishing the functions of Planning, Acting, and Controlling (PAC) from the modules performing them. This division shapes what a policy must learn: depending on what the controller handles, it may jointly predict base and arm motions or simply output hand targets. We also examine how robots learn coordination across embodiments from real and simulated sources, from human videos to robot data, and compare how observation representations and action spaces capture body-hand and mobility-manipulation coupling. Assessing these choices requires more than task success, which rarely reveals whether a robot relied on a good starting stance, active body adjustment, or low-level control, or whether it can recover from disturbances. Comparing benchmarks with real-world applications, we analyze when whole-body coordination is needed, its practical gains, and the open challenges limiting its reliability. We hope this survey encourages researchers across robotics to recognize shared coordination problems and explore new solutions.",
-      "image": "https://arxiv.org/html/2612.37522v1/coordination-mechanisms.png"
-    },
-    {
-      "id": "news-80623843",
-      "type": "news",
-      "source": "AWS ML",
-      "region": "海外",
-      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "authors": "AWS ML",
-      "published": "2026-12-24",
-      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "raw_summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code."
+      "url": "https://arxiv.org/abs/2612.35524",
+      "raw_summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along independent trajectories and, wherever these disagree, measures the files again. We score perception and answers separately on ten backbones, three GPT models and seven open-weight models from 9B to 552B parameters. Over a tools-only agent, Omni-Agent improves perception on hard tasks by 10.1 points and overall answer accuracy by 8.8 points on average, with gains on every backbone. With GPT-6.2-sol it reaches 98.1% perception accuracy and surpasses Claude Code with Claude Opus 5 by 12.5 points on hard tasks.",
+      "image": "https://arxiv.org/html/2612.35524v1/fig_arch.png"
     },
     {
       "id": "news-gh-1008713177",
@@ -77,7 +66,7 @@
       "region": "国内",
       "title": "QwenLM/qwen-code",
       "authors": "通义千问 Qwen",
-      "published": "2026-12-24",
+      "published": "2026-12-25",
       "url": "https://github.com/QwenLM/qwen-code",
       "raw_summary": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK."
     },
@@ -88,20 +77,31 @@
       "region": "国内",
       "title": "MoonshotAI/kimi-code",
       "authors": "月之暗面 Kimi",
-      "published": "2026-12-24",
+      "published": "2026-12-25",
       "url": "https://github.com/MoonshotAI/kimi-code",
       "raw_summary": "Kimi Code CLI  —  The Starting Point for Next-Gen Agents"
     },
     {
-      "id": "news-31703675",
+      "id": "news-14304354",
       "type": "news",
-      "source": "OpenAI",
+      "source": "AWS ML",
       "region": "海外",
-      "title": "Animating worlds",
-      "authors": "OpenAI",
-      "published": "2026-12-23",
-      "url": "https://openai.com/index/animating-worlds",
-      "raw_summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "authors": "AWS ML",
+      "published": "2026-12-24",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "raw_summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code."
+    },
+    {
+      "id": "news-gh-1219841349",
+      "type": "news",
+      "source": "通义千问 Qwen · GitHub",
+      "region": "国内",
+      "title": "QwenLM/FlashQLA",
+      "authors": "通义千问 Qwen",
+      "published": "2026-12-24",
+      "url": "https://github.com/QwenLM/FlashQLA",
+      "raw_summary": "high-performance linear attention kernel library built on TileLang"
     }
   ]
 }
