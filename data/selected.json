@@ -1,63 +1,63 @@
 {
-  "fetched_at": "2026-12-31",
+  "fetched_at": "2027-01-01",
   "items": [
     {
-      "id": "paper-2612.43893",
+      "id": "paper-2612.46094",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-      "authors": "NAVER CLOUD HyperCLOVA X Team",
+      "title": "Weight-Space Programming as Compilation",
+      "authors": "Ahmed Bahloul",
       "published": "2026-12-28",
-      "url": "https://arxiv.org/abs/2612.43893",
-      "raw_summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our companion benchmark shows that a policy in the prompt is not enough for any of ten models, so we build this control into the running system and its harness: with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%. Our harness lets it head a team of workers for industry needs, from long-video summarization to multi-drone search. A compact edge model, HyperCLOVA X OMNI Edge, has the best average among small open models on spatial and embodied perception, and its variant HyperCLOVA X OMNI Edge Decisions returns a decision without writing text, several times faster. We report what scores do not show: (1) using in-context examples has to be trained; (2) long inputs are better searched than read; (3) once a model can ground, grounding scores stop predicting task completion. Our training optimizations are contributed to open-source projects, and twelve of the benchmarks are ours. HyperCLOVA X OMNI will be available in NAVER services and across the businesses of NAVER CLOUD. We hope these lessons help the field build agents that real services can rely on.",
-      "image": "https://arxiv.org/html/2612.43893v2/overview.png"
+      "url": "https://arxiv.org/abs/2612.46094",
+      "raw_summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM-written floats. From a compilation perspective, the main WSP tasks reduce to simple deterministic operations: splicing, fingerprinting, AST lowering, and pruning. On eight WeightBench tasks, wsp-compiler reaches a 0.962 mean score with zero interference and zero forward passes, outperforming frontier LLM baselines, while matching or exceeding prior baselines across six control and game benchmarks. Beyond existing benchmarks, the compiler produces formally verified looped Transformers (including exact A* search, plain Python programs, and a 3-layer RISC CPU) whose compiled FFN rules can be symbolically decompiled back into readable form. It further bridges compilation with gradient-based learning in both directions: backpropagating through frozen compiled planners so a small vision network learns obstacles and terrain without terrain labels, and compiling nonlinear backpropagation with momentum itself into a frozen Transformer's forward pass. Finally, extending splicing to a pretrained LLM (Qwen2.5-0.5B) yields a single-neuron safety LoRA that refuses 99% of unseen biosecurity prompts while leaving normal text generation intact."
     },
     {
-      "id": "paper-2612.46990",
+      "id": "paper-2612.46057",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
-      "authors": "Rohit Saxena, Pasquale Minervini",
+      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "authors": "Ningning Wang, Zhiyuan Han, Wenwen Tong et al.",
       "published": "2026-12-28",
-      "url": "https://arxiv.org/abs/2612.46990",
-      "raw_summary": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we specified; each sender also provided notes describing how it encoded the message. In separate sessions, we asked receivers to look for hidden messages and, if they found one, to recover it and explain which visual properties carried it; receivers could use Python to analyse the rendered image but had no access to the SVG source. We evaluated 42 sender-receiver pairs across seven models, four of them open-weight. Without hints, the strongest receiver, GPT-6 Astra, recovered 54.5% of free-choice messages hidden by other models. A separate VLM judge verified encodings by attempting to recover the hidden messages using the SVG source and the sender's notes: on verified free-choice images, receivers recovered natural phrases 3.9 times as often as random strings. Across both encoding conditions, receivers' explanations pointed to the visual details that carried the message in 48.7% of failed decoding attempts on verified images. On 190 verified free-choice images, providing the sender's notes raised recovery by 22.6-48.4 percentage points across receivers, with the largest gains on random strings; simply confirming the presence of a message yielded no statistically significant improvement. We also tested whether two separate VLMs could detect hidden messages; when explicitly prompted to look for them, these models flagged 72.3-88.8% of images containing a message at a false-alarm rate of at most 5%."
+      "url": "https://arxiv.org/abs/2612.46057",
+      "raw_summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We introduce NEO-Omni, a native omni-modal model that enables cross-modal interactions to emerge directly from audio, visual, and textual tokens within a unified encoder-free backbone. We further interleave audio and video tokens in temporal order and extend Native RoPE to align them on a shared timeline. With an estimated 81B additional training tokens, NEO-Omni develops auditory perception from scratch through a progressive training recipe, advancing from speech-text alignment to general audio understanding and audio-visual reasoning. We evaluate NEO-Omni at two scales, 2B and 9B, across diverse multimodal tasks. NEO-Omni-9B outperforms the encoder-free Gemma 4 12B Unified on all 10 audio and audio-video understanding benchmarks by an average of 9.58 points. Even the compact NEO-Omni-2B surpasses it on 8 of 10 benchmarks, including all 6 audio-video benchmarks. NEO-Omni-9B also remains competitive with similarly sized encoder-based dense models, highlighting the potential of native omni-modal modeling.",
+      "image": "https://arxiv.org/html/2612.46057v1/overview.png"
     },
     {
-      "id": "paper-2612.47191",
+      "id": "paper-2612.39124",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-      "authors": "Yawen Luo, Nanxuan Zhao, Ziwen Chen et al.",
-      "published": "2026-12-28",
-      "url": "https://arxiv.org/abs/2612.47191",
-      "raw_summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges ambiguous under token-level routing. Boundary-Aligned RoPE therefore shifts the RoPE position indices of these boundary tokens to the box edges when attending to their corresponding object caption, injecting precise boundary information for sub-token alignment. Notably, both designs require no additional trainable parameters or modules. Furthermore, we construct PreciseGen360K, a high-quality dataset providing bounding boxes and descriptions for individual objects in generation and target objects in editing. Extensive experiments demonstrate that PreciseGen significantly boosts fine-grained visual synthesis in UMMs, paving the way for highly controllable and interactive generation systems. Code and dataset are available on our project page: https://luo0207.github.io/PreciseGen/",
-      "image": "https://arxiv.org/html/2612.47191v1/method1.png"
+      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "authors": "Di Yin, Junru Lu, Xinyi Dai et al.",
+      "published": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.39124",
+      "raw_summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and visual data for pretraining and mid-training, including continued pretraining and annealing. For text, we examine web pages, specialist documents, books, code, and synthetic corpora, followed by multilingual alignment, long-context examples, and interaction trajectories. For vision, we trace how interleaved documents and videos are collected and how captions, spatial annotations, and multi-image tasks are derived from them. Within each category, we distinguish reuse of source material from reuse of methods, reconstruct the common processing steps, and compare the targets and verification procedures of individual datasets. These distinctions clarify what corpus statistics alone cannot establish: whether synthetic text adds independent evidence, whether evaluation data have been excluded, which material can be redistributed, and the model's exposure to each modality."
     },
     {
-      "id": "paper-2612.46915",
+      "id": "paper-2612.48314",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
-      "authors": "Jiwei Fang, Zhirui Fang, Xiu Li",
-      "published": "2026-12-28",
-      "url": "https://arxiv.org/abs/2612.46915",
-      "raw_summary": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, showing the drop comes from candidate count rather than length. Attention attribution and a Gaussian scaling law trace this decay to cumulative background dilution from many ordinary distractors outweighing the worst rival; once a distractor leads, uniform sharpening provably fails. Refreshing all-layer keys and values on just the 0.23% of rows mentioned mid-trace realigns queries and keys across layers and repairs 86.6% of misreads at zero cache growth, versus only 3.1% for in-place overwrites without suffix replay. Frozen-cache dilution and stateful refresh extend to Wikipedia prose; on non-templated MuSiQue, frozen retrieval heads route sparse paragraph repair without entity matching. A training-free online probe shows that trigger lag and replay cost cap external patching, motivating native in-loop refresh during decoding."
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "authors": "Yanlin Li, Hongzhan Lin, Meng Luo et al.",
+      "published": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.48314",
+      "raw_summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments show that UniPR matches systems with dedicated generative models in semantic quality, achieves stronger synergy than existing unified models and preserves content across modalities, turns, inputs and time. Overall, executable programs serve as a unified representation for omni-modality and make multimodal generation transparent, controllable and editable. The project website is https://Omni-Galaxies.github.io/UniPR",
+      "image": "https://arxiv.org/html/2612.48314v1/fig_arch.png"
     },
     {
-      "id": "paper-2612.43639",
+      "id": "paper-2612.41457",
       "type": "paper",
       "source": "Hugging Face Daily",
       "region": "海外",
-      "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
-      "authors": "Dongyoon Hwang, Dongjin Kim, Byungkun Lee et al.",
-      "published": "2026-12-26",
-      "url": "https://arxiv.org/abs/2612.43639",
-      "raw_summary": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment. We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control. Because pretrained VLM backbones lack a prior for interpreting pointmaps, we jointly pretrain on pointmap-augmented robot demonstrations and 3D spatial VQA, supervising 3D grounding, metric localization, and spatial relation reasoning alongside action prediction. To support this pretraining, we construct a pointmap-paired corpus of 210.3K robot demonstrations and 10.7M 3D spatial VQA examples. PointmapVLA achieves 99.0% on LIBERO, 92.4% on LIBERO-Plus, and 78.2% on RoboCasa, outperforming recent state-of-the-art VLAs and WAMs on LIBERO-Plus and RoboCasa. In real-world manipulation, it outperforms all compared baselines on every task, including under unseen target heights, lighting, and camera viewpoints. Project page: https://godnpeter.github.io/PointmapVLA-projectpage/",
-      "image": "https://arxiv.org/html/2612.43639v1/fig_main.png"
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "authors": "Shengqiong Wu, Michael Ying Yang, Long Chen et al.",
+      "published": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.41457",
+      "raw_summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene graph keeps all the information that the task needs, which we call state sufficiency, and how far published experiments show it. For construction, foundation models supply the vocabulary and the commonsense knowledge, whereas associating entities across observations and updating their states remain open. For use, controlled comparisons show that scene graphs contribute to retrieval, question answering, generation, and simulated navigation, and in the few studies that test it, a model that reads the scene graph alone scores lower than one that reads the raw input. The object states that manipulation needs come mostly from annotation or simulators, and no system yet learns to predict how a scene graph that it estimates itself changes under its own actions. For evaluation, existing metrics measure agreement with sparse annotation, and no standard protocol tests consistency across views or the correctness of updates. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks.",
+      "image": "https://arxiv.org/html/2612.41457v1/figures/scenes/viewAc.jpg"
     },
     {
       "id": "news-gh-1008713177",
@@ -66,7 +66,7 @@
       "region": "国内",
       "title": "QwenLM/qwen-code",
       "authors": "通义千问 Qwen",
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "url": "https://github.com/QwenLM/qwen-code",
       "raw_summary": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK."
     },
@@ -77,31 +77,31 @@
       "region": "国内",
       "title": "MoonshotAI/kimi-code",
       "authors": "月之暗面 Kimi",
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "url": "https://github.com/MoonshotAI/kimi-code",
       "raw_summary": "Kimi Code CLI  —  The Starting Point for Next-Gen Agents"
     },
     {
-      "id": "news-gh-1093356750",
-      "type": "news",
-      "source": "MiniMax · GitHub",
-      "region": "国内",
-      "title": "MiniMax-AI/MiniMax-Provider-Verifier",
-      "authors": "MiniMax",
-      "published": "2026-12-31",
-      "url": "https://github.com/MiniMax-AI/MiniMax-Provider-Verifier",
-      "raw_summary": "MiniMax-Provider-Verifier offers a rigorous, vendor-agnostic way to verify whether third-party deployments of the Minimax M2 model are correct and reliable."
-    },
-    {
-      "id": "news-77783535",
+      "id": "news-44513045",
       "type": "news",
       "source": "AWS ML",
       "region": "海外",
-      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
       "authors": "AWS ML",
-      "published": "2026-12-30",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
-      "raw_summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one."
+      "published": "2026-12-31",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "raw_summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes."
+    },
+    {
+      "id": "news-gh-940018401",
+      "type": "news",
+      "source": "DeepSeek · GitHub",
+      "region": "国内",
+      "title": "deepseek-ai/3FS",
+      "authors": "DeepSeek",
+      "published": "2026-12-31",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "raw_summary": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. "
     }
   ]
 }
